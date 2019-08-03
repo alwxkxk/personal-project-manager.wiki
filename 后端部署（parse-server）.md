@@ -4,6 +4,7 @@
 ![数据储存方案.png](https://i.loli.net/2019/08/03/1EuazL9tHx5gVWC.png)
 
 ## 部署
+安装parse-server后，修改`config.json`。填写`appId`,`masterKey`(可自行生成或填自己习惯用的)，数据库地址`databaseURI`，`auth`里配置了支持github作为第三方认证登陆。
 ```json
 {
   "appId": "{your_app_id}",
@@ -18,8 +19,6 @@
   }
 }
 ```
-安装parse-server后，修改`config.json`填写`appId`,`masterKey`(可自行生成或填自己习惯用的)，数据库地址`databaseURI`，`auth`里配置了支持github作为第三方认证登陆。
-
 ## Github 授权登陆
 
 ## Cloud Code
